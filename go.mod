@@ -3,7 +3,7 @@ module github.com/UnitVectorY-Labs/localmodelproxy
 go 1.27.0 // GOVERSION
 
 require (
-	github.com/charmbracelet/bubbletea v1.3.10
+	github.com/charmbracelet/bubbletea v1.3.11
 	github.com/charmbracelet/lipgloss v1.1.0
 	golang.org/x/oauth2 v0.38.0
 	golang.org/x/term v0.48.0
